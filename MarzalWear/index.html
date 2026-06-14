@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Marzal Wear</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1 class="logo">MARZAL</h1>
+
+    <div class="carrinho">
+    🛒 <span id="contador">0</span> | Total: R$ <span id="total">0,00</span>
+</div>
+    <div class="mensagem" id="mensagem"></div>
+
+    <button class="menu-btn" onclick="abrirMenu()">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <a href="#">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+</header>
+
+<section class="banner">
+
+   <h2>STREETWEAR COM ATITUDE</h2>
+
+<p>Estilo, conforto e autenticidade.</p>
+
+<a href="#produtos">
+    <button>Comprar Agora</button>
+</a>
+
+</section>
+
+
+<section class="produtos" id="produtos">
+
+    <h2 class="titulo-produtos">PRODUTOS</h2>
+
+    <div class="lista-produtos">
+
+        <div class="card card1">
+            <img src="imagens/camiseta.jpg">
+
+            <h3>Camiseta Oversized</h3>
+
+            <p class="descricao">Conforto e estilo oversized premium.</p>
+
+            <p class="preco">R$ 119,90</p>
+
+            <button onclick="adicionarCarrinho('Camiseta Oversized')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card card2">
+            <img src="imagens/moletom.jpg">
+
+            <h3>Moletom Oversized</h3>
+
+            <p class="descricao">Visual streetwear moderno e confortável.</p>
+
+            <p class="preco">R$ 199,90</p>
+
+            <button onclick="adicionarCarrinho('Moletom Oversized')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card card3">
+            <img src="imagens/short.jpg">
+
+            <h3>Short Moletom</h3>
+
+            <p class="descricao">Peça casual perfeita para o dia a dia.</p>
+
+            <p class="preco">R$ 89,90</p>
+
+            <button onclick="adicionarCarrinho('Short Moletom')">
+                Comprar
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="beneficios">
+
+    <div>
+    <h3>🚚 Entrega Rápida</h3>
+    <p>Enviamos seus pedidos com rapidez e segurança.</p>
+</div>
+
+<div>
+    <h3>🔥 Estilo Exclusivo</h3>
+    <p>Peças inspiradas na cultura streetwear moderna.</p>
+</div>
+
+<div>
+    <h3>⭐ Qualidade Premium</h3>
+    <p>Conforto, durabilidade e acabamento de qualidade.</p>
+</div>
+
+<div>
+    <h3>🔒 Compra Segura</h3>
+    <p>Pagamento protegido e atendimento confiável.</p>
+</div>
+
+</section>
+
+<section class="sobre">
+
+    <div class="sobre-texto">
+
+        <h2>Sobre a Marzal</h2>
+
+        <p>
+           A Marzal Wear nasceu para quem busca mais do que roupas: busca atitude, identidade e estilo. Nossa missão é oferecer peças confortáveis, modernas e autênticas para quem quer se destacar sem abrir mão da qualidade. Cada coleção é pensada para representar a cultura streetwear e a personalidade de quem veste Marzal. 
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <h2>MARZAL WEAR</h2>
+
+    <p>Streetwear com atitude.</p>
+
+    <p>© 2026 Marzal Wear - Todos os direitos reservados.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/55199982492326">
+    💬 Fale conosco
+</a>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
